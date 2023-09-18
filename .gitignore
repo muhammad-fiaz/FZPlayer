@@ -1,2 +1,4 @@
 !/keystore.properties
 /keystore.properties
+config.bat
+node_modules
